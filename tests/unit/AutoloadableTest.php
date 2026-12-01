@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\GhReadme\Tests\unit;
+namespace ErnestDefoe\GhReadme\Tests\unit;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
@@ -12,7 +12,7 @@ use PHPUnit\Framework\TestCase;
  * the bug was invisible for a release.
  *
  * `MarkdownToHtml` declared `ErnestDefoe\...` where the PSR-4 prefix — and
- * every other file — is `Ernestdefoe\...`. Composer matches the namespace
+ * every other file — was `Ernestdefoe\...` (all are `ErnestDefoe\...` now). Composer matches the namespace
  * prefix as a string, so one capital letter made the class unloadable. It
  * survived review, a release and a tag because macOS has a case-insensitive
  * filesystem: the FILE is always found locally, and only the Linux host it

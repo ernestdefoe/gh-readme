@@ -1,12 +1,13 @@
 <?php
 
-namespace Ernestdefoe\GhReadme\Service;
+namespace ErnestDefoe\GhReadme\Service;
 
 /*
- * 🚨 `Ernestdefoe`, lowercase d — the same as every other file here and as the
- * PSR-4 prefix in composer.json. This file declared `ErnestDefoe` and was
- * therefore not autoloadable at all: Composer matches the namespace prefix as
- * a string, so one capital letter makes the class invisible.
+ * 🚨 `ErnestDefoe`, capital D — the same as every other file here and as the
+ * PSR-4 prefix in composer.json. This file once declared `ErnestDefoe` while
+ * everything else was `Ernestdefoe`, and was therefore not autoloadable at
+ * all: Composer matches the namespace prefix as a string, so one capital
+ * letter makes a class invisible.
  *
  * It survived review because macOS has a case-insensitive filesystem, so the
  * FILE is always found locally and only the deployed Linux host disagrees.

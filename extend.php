@@ -9,9 +9,9 @@
  * that was distributed with this source code.
  */
 
-namespace Ernestdefoe\GhReadme;
+namespace ErnestDefoe\GhReadme;
 
-use Ernestdefoe\GhReadme\Api\FetchReadmeController;
+use ErnestDefoe\GhReadme\Api\FetchReadmeController;
 use Flarum\Extend;
 
 return [

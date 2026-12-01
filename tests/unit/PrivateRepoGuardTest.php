@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\GhReadme\Tests\unit;
+namespace ErnestDefoe\GhReadme\Tests\unit;
 
-use Ernestdefoe\GhReadme\Service\GithubReadmeFetcher;
-use Ernestdefoe\GhReadme\Service\ImageMirror;
+use ErnestDefoe\GhReadme\Service\GithubReadmeFetcher;
+use ErnestDefoe\GhReadme\Service\ImageMirror;
 use Flarum\Settings\SettingsRepositoryInterface;
 use GuzzleHttp\Client;
 use GuzzleHttp\Handler\MockHandler;

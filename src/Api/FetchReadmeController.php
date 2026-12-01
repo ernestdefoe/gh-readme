@@ -9,10 +9,10 @@
  * that was distributed with this source code.
  */
 
-namespace Ernestdefoe\GhReadme\Api;
+namespace ErnestDefoe\GhReadme\Api;
 
-use Ernestdefoe\GhReadme\Service\GithubReadmeFetcher;
-use Ernestdefoe\GhReadme\Service\MarkdownToHtml;
+use ErnestDefoe\GhReadme\Service\GithubReadmeFetcher;
+use ErnestDefoe\GhReadme\Service\MarkdownToHtml;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;
 use Illuminate\Contracts\Cache\Repository as CacheRepository;

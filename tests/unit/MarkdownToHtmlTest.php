@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\GhReadme\Tests\unit;
+namespace ErnestDefoe\GhReadme\Tests\unit;
 
-use Ernestdefoe\GhReadme\Service\MarkdownToHtml;
+use ErnestDefoe\GhReadme\Service\MarkdownToHtml;
 use PHPUnit\Framework\TestCase;
 
 class MarkdownToHtmlTest extends TestCase

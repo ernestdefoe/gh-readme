@@ -9,7 +9,7 @@
  * that was distributed with this source code.
  */
 
-namespace Ernestdefoe\GhReadme\Service;
+namespace ErnestDefoe\GhReadme\Service;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 use GuzzleHttp\Client;

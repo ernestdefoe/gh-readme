@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\GhReadme\Tests\integration\api;
+namespace ErnestDefoe\GhReadme\Tests\integration\api;
 
-use Ernestdefoe\GhReadme\Service\GithubReadmeFetcher;
-use Ernestdefoe\GhReadme\Service\ImageMirror;
+use ErnestDefoe\GhReadme\Service\GithubReadmeFetcher;
+use ErnestDefoe\GhReadme\Service\ImageMirror;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
