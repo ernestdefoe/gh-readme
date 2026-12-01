@@ -47,7 +47,10 @@
                 "name": "fab fa-github",
                 "backgroundColor": "#24292f",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/markdown"
+            ]
         }
     },
     "require-dev": {
